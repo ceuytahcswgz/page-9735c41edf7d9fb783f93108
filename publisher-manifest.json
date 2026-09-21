@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "856d828c3dd0ac56ea6e1afc",
+  "owner": "ceuytahcswgz",
+  "repo": "page-9735c41edf7d9fb783f93108",
+  "title": "可乐云(ColaCloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9735c41edf7d9fb783f93108",
+      "a": "可乐云(ColaCloud)",
+      "b": "2027官方最新地址导航",
+      "entity": "可乐云(ColaCloud)",
+      "brand": "可乐云(ColaCloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6419c0495a94b081950756f4cd600bf76e2c0097312fff5aafd95b8dc0a49da0",
+      "content": {
+        "primary_entity": "可乐云(ColaCloud)",
+        "keyword1": "可乐云(ColaCloud)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，订阅配置完成后即可在可乐云(ColaCloud)使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与月流量挑好套餐，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，轻松上路",
+          "AI_DESCRIPTION": "，可乐云(ColaCloud) 提供基础版、旗舰版与团队版三种订阅档位，覆盖 100GB 到 1000GB 月流量与 3 至 20 台设备，可选 IPLC 专线与原生流媒体解锁，按年付更划算。",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路三个维度对比，就能找到合适的档位。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备，适合轻度单机使用；旗舰版每月 300GB、支持 5 台设备，兼顾流媒体与游戏。",
+          "AI_FEATURE_TEXT_2": "团队版每月 1000GB、支持 20 台设备，含 VIP 高带宽节点与企业定制路由，适合多人协作场景。",
+          "AI_FEATURE_TEXT_3": "三档均支持按月或按年计费，年付价格约为十个月月费，长期使用可选年付节省开支。",
+          "AI_FEATURE_TITLE_1": "按流量与设备选档",
+          "AI_FEATURE_TITLE_2": "团队场景高带宽",
+          "AI_FEATURE_TITLE_3": "计费周期灵活",
+          "AI_GUIDE_INTRO": "三步完成可乐云(ColaCloud)订阅配置与客户端接入。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "可乐云(ColaCloud) 面向需要稳定海外连接的用户，提供多档订阅与多种客户端支持。按设备数量与月流量选择套餐，配置订阅后即可在常用设备上使用。",
+          "AI_HERO_SUBTITLE": "多档订阅，覆盖多设备连接",
+          "AI_HIGHLIGHT_1": "基础版 100GB 月流量，3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线与流媒体解锁",
+          "AI_HIGHLIGHT_3": "团队版 1000GB，支持 20 台设备",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版平衡流量与线路，团队版面向多人高带宽需求。可按月或按年付费，年付更省。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常设备数量与每月流量，从基础版、旗舰版、团队版中挑一个档位。",
+          "AI_STEP_TEXT_2": "确认设备系统是否有对应客户端，并核对同时在线设备数上限是否够用。",
+          "AI_STEP_TEXT_3": "参照所选客户端的配置文档导入订阅信息，完成后即可连接使用。",
+          "AI_STEP_TITLE_1": "选服务档位",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "可乐云(ColaCloud) 订阅指南",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "可乐云套餐的流量每月会清零吗？",
+          "AI_FAQ_ANSWER_1": "可乐云套餐按自然月重置流量，基础版 100GB、旗舰版 300GB、团队版 1000GB，当月未用完的部分不结转至下月，建议按实际用量选档。",
+          "AI_FAQ_QUESTION_2": "三档套餐分别支持多少台设备同时在线？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。同时在线设备超出上限时，部分设备会被断开，按常用设备数量选套餐可以避免。",
+          "AI_FAQ_QUESTION_3": "旗舰版的 IPLC 专线适合哪些场景？",
+          "AI_FAQ_ANSWER_3": "旗舰版包含 IPLC 专线节点，针对游戏加速和低延迟场景做了优化，同时提供全节点原生流媒体解锁与 7x24 优先工单支持，适合对线路质量有要求的用户。",
+          "AI_FAQ_QUESTION_4": "年付和月付的差别在哪里？",
+          "AI_FAQ_ANSWER_4": "年付按 10 个月计价，基础版 150 元/年、旗舰版 350 元/年、团队版 850 元/年，相比按月支付可省下两个月费用，适合确定长期使用的用户。",
+          "AI_FAQ_QUESTION_5": "团队版支持企业定制路由吗？",
+          "AI_FAQ_ANSWER_5": "团队版提供企业定制路由与专属客户经理服务，并可使用 VIP 专属高带宽节点，适合多人协作或对路由有特殊要求的团队选择。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hsdzn.cn",
+    "host": "hsdzn.cn"
+  },
+  "file_hashes": {
+    "index.html": "022eceade9601cdf7606a18780a932211605e13e08b57be726db90f45461ee4d",
+    "sitemap.xml": "9c9a85c06bfd4ca9369ed32fad21d34ad4c7f8f932e7864d421a1e19480ceaa8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "062637164c9525f315b93f7b73907475adb2fc8b2244590c8ff2cbbbe55d42fe",
+    "robots.txt": "85e68a8e88efd4be23cdf167c14b44785f87325522f391f4e1c0bdb6502ba7b9",
+    "a0ae5c07ff2779d90edab1a5b10095c5.txt": "0f17c0d00f7461fa014200425e2aa0e329313fbcc386f3c5de1c83f5390afe2a"
+  },
+  "revision": "6a618adc71d1b5b82c8d7b4eb17475281cefbdf35fae302461f485055e0f236d"
+}
